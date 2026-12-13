@@ -1,0 +1,6 @@
+
+> clawhunt-2694-audit-page@1.0.0 build
+> tsc --noEmit && vite build
+
+tests/e2e/audit.spec.ts(13,101): error TS2339: Property 'innerText' does not exist on type 'HTMLElement | SVGElement'.
+  Property 'innerText' does not exist on type 'SVGElement'.

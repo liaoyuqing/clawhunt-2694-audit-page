@@ -1,0 +1,13 @@
+
+Running 6 tests using 1 worker
+
+(node:39844) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\e2e\audit.spec.ts:11:3 › 审计日志查看页 › 列表默认 6 列 10 行，且首屏只发一次列表请求 (1.3s)
+  ok 2 [chromium] › tests\e2e\audit.spec.ts:20:3 › 审计日志查看页 › 按操作人/操作类型/对象/敏感级筛选后只剩 1 条，并同步到 URL (1.5s)
+  ok 3 [chromium] › tests\e2e\audit.spec.ts:42:3 › 审计日志查看页 › 展开行显示变更前后快照，收起再展开命中缓存不重复请求 (1.2s)
+  ok 4 [chromium] › tests\e2e\audit.spec.ts:54:3 › 审计日志查看页 › 导出申请：理由不足 8 字禁用提交，提交成功后审批列表新增待审批行，重复范围返回 409 (3.1s)
+  ok 5 [chromium] › tests\e2e\audit.spec.ts:69:3 › 审计日志查看页 › 空态、加载态、错误态三种状态可复现，错误态重试后恢复列表 (1.7s)
+  ok 6 [chromium] › tests\e2e\audit.spec.ts:80:3 › 审计日志查看页 › 无审计权限时显示 403 页，且不发起任何列表请求 (732ms)
+
+  6 passed (12.0s)

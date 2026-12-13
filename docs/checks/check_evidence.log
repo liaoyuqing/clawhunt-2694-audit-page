@@ -1,0 +1,21 @@
+PASS shots.dir E:\AI½Óµ¥\Clawhunt\delivery\work\2694\repo\docs\screenshots
+PASS shot.au-list (2880, 1800) RGB spread=87 bytes=347759
+PASS shot.au-filter (2880, 1800) RGB spread=87 bytes=294808
+PASS shot.au-expand (2880, 1800) RGB spread=87 bytes=261926
+PASS shot.au-export (2880, 1800) RGB spread=185 bytes=301133
+PASS shot.au-integrity (2880, 1800) RGB spread=87 bytes=347126
+PASS shot.au-loading (2880, 1800) RGB spread=87 bytes=202731
+PASS shot.au-empty (2880, 1800) RGB spread=87 bytes=245099
+PASS shot.au-error (2880, 1800) RGB spread=91 bytes=229028
+PASS shot.au-forbidden (2880, 1800) RGB spread=106 bytes=163963
+PASS shots.distinct 9 unique sizes
+PASS evidence.json.exists
+PASS evidence.json.total 33
+PASS evidence.json.allPass failed=0
+PASS evidence.json.passed 33
+PASS evidence.json.coverage
+PASS evidence.json.noFatal
+PASS evidence.log.exists
+PASS evidence.log.noFail
+PASS evidence.log.summary ['SUMMARY\t33/33 passed\t2026-12-13T14:57:32.931Z']
+RESULT: ALL CHECKS PASSED

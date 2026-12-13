@@ -1,0 +1,34 @@
+PASS list.headers ["时间","操作人","操作","对象","摘要","敏感级"]
+PASS list.calls {"listCalls":1}
+PASS list.rows {"rowCount":10}
+PASS shot:au-list {"bytes":347759}
+PASS filter.lastQuery.actor "u-01"
+PASS filter.lastQuery.actions ["iam.role.grant"]
+PASS filter.lastQuery.target "user:u-1042"
+PASS filter.lastQuery.sensitivity "high"
+PASS filter.url "?from=2026-12-07&to=2026-12-13&actor=u-01&actions=iam.role.grant&target=user%3Au-1042&sensitivity=high"
+PASS filter.rows {"count":1,"first":" 2026-12-13 10:12:00 林一舟 合规审计 授予角色 iam.role.grant user:u-1042 会员账号 1042 为会员账号 1042 追加「组织管理员」角色 高"}
+PASS shot:au-filter {"bytes":294808}
+PASS expand.detailCalls {"detailCalls":1}
+PASS expand.diffText "变更摘要 req-1024-a41f 共 4 个字段，3 个发生变更 变更前 变更后 字段 变更前 变更后 roles member member, org-admin status active active space_ids sp-0"
+PASS shot:au-expand {"bytes":261926}
+PASS expand.cache {"detailCallsAfterReexpand":1}
+PASS export.disabledWhenEmpty {"disabled":""}
+PASS export.enabledWhenFilled {"disabled":null}
+PASS shot:au-export {"bytes":301133}
+PASS export.submitted {"before":0,"after":1,"drawerClosed":true}
+PASS export.approvalRow "林一舟\t2026-12-07 至 2026-12-13\t | 季度合规抽查，需要核对高敏操作的完整明细。 | \t | 待审批 | \t—"
+PASS export.duplicate409 "该时间范围已有一条待审批的导出申请，请等待审批或调整范围。"
+PASS integrity.anomaly "异常"
+PASS shot:au-integrity {"bytes":347126}
+PASS state.empty "暂无数据 没有符合条件的审计记录 可以放宽时间范围、清空操作人或敏感级条件后重新查询；空态下筛选栏仍可操作。"
+PASS shot:au-empty {"bytes":245099}
+PASS state.loading "正在加载审计记录…"
+PASS shot:au-loading {"bytes":202731}
+PASS state.error "审计记录加载失败 审计查询服务暂时不可用，请稍后重试。 本次请求没有拿到数据，页面不会在错误状态下显示分页器。 重试"
+PASS shot:au-error {"bytes":229028}
+PASS state.errorRetry {"retryRows":10}
+PASS forbidden.code "403"
+PASS forbidden.noListRequest {"listCalls":0}
+PASS shot:au-forbidden {"bytes":163963}
+SUMMARY 33/33
